@@ -1,4 +1,4 @@
-[ùxùzx](www.gmail.com) 
+[Home page](home) 
 
 Welcome to the Projet-pilote wiki!
 
