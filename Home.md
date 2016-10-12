@@ -1,3 +1,3 @@
 Welcome to the Projet-pilote wiki!
 
-[[Page1|Lien vers une autre page]]
+[[Lien vers une autre page - Cliquez-ici|Lien vers une autre page]]
