@@ -1,4 +1,7 @@
-L'objectif principal de l'outil est d'aider les conseillers en acquisition à intégrer des clauses, des critères et des caractéristiques écoresponsables. 
+
+# Outil d'aide à l'intégration 
+
+L'objectif principal de l'outil est d'aider 
 
 |Direction et services| 
 |---------------------|
